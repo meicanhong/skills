@@ -1,7 +1,7 @@
 {
   "name": "pstack-workflow",
   "displayName": "pstack Workflow",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "5-stage development workflow rules and /pstack-next stage advancer built on top of pstack for Antigravity.",
   "author": "meicanhong",
   "repository": "https://github.com/meicanhong/skills",
