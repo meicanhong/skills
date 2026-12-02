@@ -15,8 +15,9 @@ Personal skill collection.
 ```bash
 git clone https://github.com/meicanhong/skills.git
 cd skills
-./install.sh                # Already have pstack: install pstack-workflow via symlink
+./install.sh                # Already have pstack: install pstack-workflow and seed pstack-models.md if absent
 ./install.sh --with-pstack  # Fresh setup: install both pstack and pstack-workflow
+./install.sh --reset-models # Also overwrite existing ~/.gemini/config/pstack-models.md with recommended defaults
 ```
 
 ## Archived skills (unmaintained)
