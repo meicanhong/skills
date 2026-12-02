@@ -8,6 +8,16 @@ Personal skill collection.
 - [`starrocks`](starrocks/SKILL.md): Alibaba Cloud EMR Serverless StarRocks development and operations.
 - [`ui-guidelines`](ui-guidelines/SKILL.md): Global UI Design System for modern SaaS / enterprise dashboards built with Tailwind CSS and shadcn/ui.
 - [`pstack`](pstack/README.md): Agent skills, subagents, and hooks plugin bundle.
+- [`pstack-workflow`](pstack-workflow/README.md): Antigravity plugin bundling the 5-stage `pstack` development workflow rules (`rules/AGENTS.md`) and `/pstack-next` stage advancer.
+
+## Team quick install (Antigravity)
+
+```bash
+git clone https://github.com/meicanhong/skills.git
+cd skills
+./install.sh                # Already have pstack: install pstack-workflow via symlink
+./install.sh --with-pstack  # Fresh setup: install both pstack and pstack-workflow
+```
 
 ## Archived skills (unmaintained)
 

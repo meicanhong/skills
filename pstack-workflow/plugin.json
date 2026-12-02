@@ -1,0 +1,13 @@
+{
+  "name": "pstack-workflow",
+  "displayName": "pstack Workflow",
+  "version": "1.0.0",
+  "description": "5-stage development workflow rules and /pstack-next stage advancer built on top of pstack for Antigravity.",
+  "author": "meicanhong",
+  "repository": "https://github.com/meicanhong/skills",
+  "suggestedPrompts": [
+    "/pstack-next",
+    "按 pstack-workflow 梳理这个需求的阶段 1 对齐清单",
+    "帮我 review 当前分支的改动"
+  ]
+}
